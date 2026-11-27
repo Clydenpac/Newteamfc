@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore the Newteam FC under-21 talent showcase." />
+    <meta name="theme-color" content="#111111" />
+    <title>U21 Talent | Newteam FC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="talent-page.js" defer></script>
+  </head>
+  <body class="talent-page">
+    <div class="topline">
+      <p>One club. One city. All of us.</p>
+      <a href="index.html#skills-heading">Submit your skills <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header talent-header">
+      <a class="brand" href="index.html#home" aria-label="Newteam FC home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark__star">✦</span>
+          <span class="brand-mark__letters">NT</span>
+        </span>
+        <span class="brand-name">NEWTEAM <span>FC</span></span>
+      </a>
+      <a class="talent-back-link" href="index.html#news">← Back to the club</a>
+      <a class="header-cta" href="index.html#skills-heading">Submit your skills <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="talent-page-hero" aria-labelledby="talent-page-heading">
+        <div class="talent-page-hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Newteam FC · Under 21</p>
+          <h1 id="talent-page-heading">THE NEXT<br />GENERATION<span>.</span></h1>
+          <p>Meet the next wave of men's and women's U21 talent. Skills, creativity, and a love for the game.</p>
+          <a class="button button-light" href="#talent-directory">Explore the talent <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="talent-page-hero-image" role="img" aria-label="Placeholder football photo for the Newteam U21 talent showcase"></div>
+        <div class="talent-page-hero-shade"></div>
+      </section>
+
+      <section class="talent-directory section-shell" id="talent-directory" aria-labelledby="talent-directory-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Skills showcase</p>
+            <h2 id="talent-directory-heading">FIND YOUR <span>PLAYER.</span></h2>
+          </div>
+          <a class="button button-dark" href="index.html#skills-heading">Add your skills <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="talent-disclaimer">
+          <span class="submission-note-icon" aria-hidden="true">i</span>
+          <p><strong>Showcase preview.</strong> These are sample profiles with placeholder photos. No player videos or real athlete profiles have been published yet.</p>
+        </div>
+
+        <div class="talent-filters" role="group" aria-label="Filter showcase by team">
+          <button class="talent-filter is-active" type="button" aria-pressed="true" data-filter="all">All talent <span>8</span></button>
+          <button class="talent-filter" type="button" aria-pressed="false" data-filter="men">Men's U21 <span>4</span></button>
+          <button class="talent-filter" type="button" aria-pressed="false" data-filter="women">Women's U21 <span>4</span></button>
+        </div>
+
+        <div class="talent-directory-grid" id="talent-directory-grid" aria-live="polite">
+          <article class="talent-directory-card" data-gender="men">
+            <div class="talent-directory-photo talent-photo-one" role="img" aria-label="Placeholder photo for sample men's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">01</span>
+              <span class="talent-card-age">18–20</span>
+            </div>
+            <div class="talent-directory-info"><span>MEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 01</h3><p>Winger <span>·</span> Dribbling</p></div>
+          </article>
+          <article class="talent-directory-card" data-gender="women">
+            <div class="talent-directory-photo talent-photo-two" role="img" aria-label="Placeholder photo for sample women's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">02</span>
+              <span class="talent-card-age">U18</span>
+            </div>
+            <div class="talent-directory-info"><span>WOMEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 02</h3><p>Midfielder <span>·</span> Ball control</p></div>
+          </article>
+          <article class="talent-directory-card" data-gender="men">
+            <div class="talent-directory-photo talent-photo-three" role="img" aria-label="Placeholder photo for sample men's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">03</span>
+              <span class="talent-card-age">U18</span>
+            </div>
+            <div class="talent-directory-info"><span>MEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 03</h3><p>Defender <span>·</span> First touch</p></div>
+          </article>
+          <article class="talent-directory-card" data-gender="women">
+            <div class="talent-directory-photo talent-photo-four" role="img" aria-label="Placeholder photo for sample women's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">04</span>
+              <span class="talent-card-age">18–20</span>
+            </div>
+            <div class="talent-directory-info"><span>WOMEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 04</h3><p>Forward <span>·</span> Finishing</p></div>
+          </article>
+          <article class="talent-directory-card" data-gender="men">
+            <div class="talent-directory-photo talent-photo-two" role="img" aria-label="Placeholder photo for sample men's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">05</span>
+              <span class="talent-card-age">18–20</span>
+            </div>
+            <div class="talent-directory-info"><span>MEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 05</h3><p>Goalkeeper <span>·</span> Reflexes</p></div>
+          </article>
+          <article class="talent-directory-card" data-gender="women">
+            <div class="talent-directory-photo talent-photo-one" role="img" aria-label="Placeholder photo for sample women's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">06</span>
+              <span class="talent-card-age">U18</span>
+            </div>
+            <div class="talent-directory-info"><span>WOMEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 06</h3><p>Winger <span>·</span> Pace</p></div>
+          </article>
+          <article class="talent-directory-card" data-gender="men">
+            <div class="talent-directory-photo talent-photo-four" role="img" aria-label="Placeholder photo for sample men's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">07</span>
+              <span class="talent-card-age">U18</span>
+            </div>
+            <div class="talent-directory-info"><span>MEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 07</h3><p>Midfielder <span>·</span> Passing</p></div>
+          </article>
+          <article class="talent-directory-card" data-gender="women">
+            <div class="talent-directory-photo talent-photo-three" role="img" aria-label="Placeholder photo for sample women's U21 player">
+              <span class="talent-photo-label">PHOTO PREVIEW</span>
+              <span class="talent-card-number">08</span>
+              <span class="talent-card-age">18–20</span>
+            </div>
+            <div class="talent-directory-info"><span>WOMEN'S U21 · SAMPLE PROFILE</span><h3>Sample Player 08</h3><p>Defender <span>·</span> Tackling</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="talent-join">
+        <div class="section-shell talent-join-content">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Your turn</p>
+            <h2>SHOW US<br />WHAT YOU'VE <span>GOT.</span></h2>
+            <p>Under 21 and ready to be seen? Send in your skills for review.</p>
+          </div>
+          <a class="button button-light" href="index.html#skills-heading">Submit your skills <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="index.html#home" aria-label="Newteam FC home">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-mark__star">✦</span><span class="brand-mark__letters">NT</span></span>
+        <span class="brand-name">NEWTEAM <span>FC</span></span>
+      </a>
+      <p>MADE FOR THE MOMENTS. BUILT FOR EVERYONE.</p>
+      <a class="back-to-top" href="#talent-page-heading">Back to top ↑</a>
+      <small>© <span id="talent-year"></span> Newteam FC. Sample showcase page.</small>
+    </footer>
+  </body>
+</html>

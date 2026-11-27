@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The home of Newteam FC. Get the latest club news, matchday updates, fixtures, and squad stories."
+    />
+    <meta name="theme-color" content="#111111" />
+    <title>Newteam FC — Made for the moments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="topline">
+      <p>One club. One city. All of us.</p>
+      <a href="#newsletter">Join the club <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Newteam FC home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark__star">✦</span>
+          <span class="brand-mark__letters">NT</span>
+        </span>
+        <span class="brand-name">NEWTEAM <span>FC</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span class="visually-hidden">Open menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <div class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="news-menu">
+            News <span class="nav-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="mega-menu" id="news-menu" aria-label="News sections">
+            <div class="mega-menu-intro">
+              <span class="mega-menu-kicker">The latest</span>
+              <strong>NEWS<br />FROM THE CLUB.</strong>
+              <a href="#news">All the news <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="mega-menu-links">
+              <a href="#news">Men's team <span aria-hidden="true">→</span></a>
+              <a href="#news">Women's team <span aria-hidden="true">→</span></a>
+              <a href="#news">Under-18s <span aria-hidden="true">→</span></a>
+              <a href="#news">Club news <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="matches-menu">
+            Matches &amp; Teams <span class="nav-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="mega-menu" id="matches-menu" aria-label="Matches and teams">
+            <div class="mega-menu-intro">
+              <span class="mega-menu-kicker">Every team. Every match.</span>
+              <strong>ALL IN.<br />ALL SEASON.</strong>
+              <a href="#fixtures">All fixtures <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="mega-menu-links">
+              <a href="#fixtures">Men's fixtures <span aria-hidden="true">→</span></a>
+              <a href="#fixtures">Women's fixtures <span aria-hidden="true">→</span></a>
+              <a href="#squad">Under-18s &amp; academy <span aria-hidden="true">→</span></a>
+              <a href="#fixtures">Results &amp; tables <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="tv-menu">
+            Newteam TV <span class="nav-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="mega-menu" id="tv-menu" aria-label="Newteam TV">
+            <div class="mega-menu-intro">
+              <span class="mega-menu-kicker">Watch. Feel. Belong.</span>
+              <strong>YOUR CLUB.<br />UP CLOSE.</strong>
+              <a href="#news">Explore Newteam TV <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="mega-menu-links">
+              <a href="#news">Latest videos <span aria-hidden="true">→</span></a>
+              <a href="#fixtures">Match highlights <span aria-hidden="true">→</span></a>
+              <a href="#squad">Player interviews <span aria-hidden="true">→</span></a>
+              <a href="#club">Behind the scenes <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="club-menu">
+            Club <span class="nav-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="mega-menu" id="club-menu" aria-label="About the club">
+            <div class="mega-menu-intro">
+              <span class="mega-menu-kicker">One club. All of us.</span>
+              <strong>THIS IS<br />OUR CLUB.</strong>
+              <a href="#club">Discover Newteam <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="mega-menu-links">
+              <a href="#club">About Newteam <span aria-hidden="true">→</span></a>
+              <a href="#club">Our story <span aria-hidden="true">→</span></a>
+              <a href="#club">Community <span aria-hidden="true">→</span></a>
+              <a href="#newsletter">Contact the club <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <a class="header-cta" href="#newsletter">Be part of it <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Footballer walking onto the pitch in a packed stadium"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> The next chapter starts here</p>
+          <h1 id="hero-title">MADE FOR<br />THE <span>MOMENTS.</span></h1>
+          <p class="hero-copy">A new team. A shared city. A million reasons to believe.</p>
+          <a class="button button-light" href="#club">This is Newteam <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-caption">
+          <span class="caption-dot"></span>
+          <span>OUR CITY. OUR COLOURS. OUR TIME.</span>
+        </div>
+        <a class="scroll-cue" href="#fixtures" aria-label="Scroll to upcoming fixture">↓</a>
+      </section>
+
+      <section class="match-section section-shell" id="fixtures" aria-labelledby="match-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Next up</p>
+            <h2 id="match-heading">THE NEXT <span>90.</span></h2>
+          </div>
+          <a class="text-link" href="#fixtures">All fixtures <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <article class="match-card">
+          <div class="match-meta">
+            <span class="match-live"><span></span> UPCOMING FIXTURE</span>
+            <span>LEAGUE · MATCHWEEK 01</span>
+          </div>
+          <div class="match-main">
+            <div class="team team-home">
+              <span class="team-crest crest-home" aria-hidden="true">NT</span>
+              <span class="team-name">NEWTEAM<br /><small>HOME</small></span>
+            </div>
+            <div class="match-time">
+              <span class="match-date">SATURDAY · 15:00</span>
+              <strong>VS</strong>
+              <span class="match-venue">THE FOUNDRY GROUND</span>
+            </div>
+            <div class="team team-away">
+              <span class="team-name">AWAY<br /><small>OPPOSITION</small></span>
+              <span class="team-crest crest-away" aria-hidden="true">FC</span>
+            </div>
+          </div>
+          <div class="match-footer">
+            <span>THE FIRST OF MANY. BE THERE.</span>
+            <a href="#newsletter">Get matchday updates <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <p class="fixture-note">Fixture details are a preview — your club's real schedule is coming soon.</p>
+      </section>
+
+      <section class="news-section" id="news" aria-labelledby="news-heading">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> The latest</p>
+              <h2 id="news-heading">WHAT'S <span>HAPPENING.</span></h2>
+            </div>
+            <div class="news-actions">
+              <a class="text-link text-link-light" href="#news">All the news <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="news-carousel" aria-label="Latest club videos">
+            <div class="news-grid" id="news-videos" tabindex="0" aria-label="10 latest Newteam FC videos">
+              <a class="news-card" href="#club">
+              <div class="news-image news-image-one" role="img" aria-label="Football pitch under stadium lights"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">02:14</span></div>
+              <div class="news-card-content">
+                <span class="category">CLUB FILM <span>·</span> 02:14</span>
+                <h3>One club. One city. Meet Newteam FC.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#squad">
+              <div class="news-image news-image-two" role="img" aria-label="Football supporters cheering together"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">01:48</span></div>
+              <div class="news-card-content">
+                <span class="category">OUR PEOPLE <span>·</span> 01:48</span>
+                <h3>The voices that make this club.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#club">
+              <div class="news-image news-image-three" role="img" aria-label="Football boots ready for a match"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">03:06</span></div>
+              <div class="news-card-content">
+                <span class="category">MATCHDAY <span>·</span> 03:06</span>
+                <h3>First whistle. First memories.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#squad">
+              <div class="news-image news-image-two" role="img" aria-label="Supporters sharing a matchday moment"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">02:32</span></div>
+              <div class="news-card-content">
+                <span class="category">BEHIND THE BADGE <span>·</span> 02:32</span>
+                <h3>A team built together.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#fixtures">
+              <div class="news-image news-image-one" role="img" aria-label="The pitch before kickoff"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">01:21</span></div>
+              <div class="news-card-content">
+                <span class="category">THE BUILD-UP <span>·</span> 01:21</span>
+                <h3>Matchday starts right here.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#squad">
+              <div class="news-image news-image-three" role="img" aria-label="Football boots on the touchline"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">02:05</span></div>
+              <div class="news-card-content">
+                <span class="category">PLAYER STORIES <span>·</span> 02:05</span>
+                <h3>More than a shirt number.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#club">
+              <div class="news-image news-image-two" role="img" aria-label="Fans coming together for their club"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">03:18</span></div>
+              <div class="news-card-content">
+                <span class="category">COMMUNITY <span>·</span> 03:18</span>
+                <h3>Football brings us together.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#fixtures">
+              <div class="news-image news-image-one" role="img" aria-label="Stadium lights shining over the ground"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">01:56</span></div>
+              <div class="news-card-content">
+                <span class="category">THE FOUNDRY GROUND <span>·</span> 01:56</span>
+                <h3>Get to know our home.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#squad">
+              <div class="news-image news-image-three" role="img" aria-label="Football gear ready for the season"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">02:44</span></div>
+              <div class="news-card-content">
+                <span class="category">ACADEMY <span>·</span> 02:44</span>
+                <h3>The next generation is here.</h3>
+              </div>
+            </a>
+            <a class="news-card" href="#club">
+              <div class="news-image news-image-two" role="img" aria-label="Supporters celebrating the start of a new club"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">01:39</span></div>
+              <div class="news-card-content">
+                <span class="category">NEWTEAM TV <span>·</span> 01:39</span>
+                <h3>This is only the beginning.</h3>
+              </div>
+            </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="matches-section" id="match-centre" aria-labelledby="matches-heading">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Results &amp; fixtures</p>
+              <h2 id="matches-heading">MATCH<span>ES.</span></h2>
+            </div>
+            <a class="text-link" href="#match-centre">Full match centre <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <div class="team-tabs" role="tablist" aria-label="Choose a team">
+            <button class="team-tab is-active" id="tab-men" type="button" role="tab" aria-selected="true" aria-controls="team-matches" data-team="men">Men's Team</button>
+            <button class="team-tab" id="tab-women" type="button" role="tab" aria-selected="false" aria-controls="team-matches" data-team="women" tabindex="-1">Women's Team</button>
+            <button class="team-tab" id="tab-u21" type="button" role="tab" aria-selected="false" aria-controls="team-matches" data-team="u21" tabindex="-1">Men U21s</button>
+            <button class="team-tab" id="tab-u19" type="button" role="tab" aria-selected="false" aria-controls="team-matches" data-team="u19" tabindex="-1">Men U19s</button>
+            <button class="team-tab" id="tab-u18" type="button" role="tab" aria-selected="false" aria-controls="team-matches" data-team="u18" tabindex="-1">Men U18s</button>
+          </div>
+
+          <div class="match-panel" id="team-matches" role="tabpanel" aria-labelledby="tab-men" tabindex="0">
+            <div class="match-cards" id="match-cards"></div>
+          </div>
+          <p class="match-data-note" id="match-data-note">Example match data for layout preview — update with Newteam FC's official fixtures.</p>
+        </div>
+      </section>
+
+      <section class="talent-section" id="talent" aria-label="Under-21 talent showcase">
+        <div class="section-shell">
+          <section class="talent-showcase" aria-labelledby="talent-showcase-heading">
+            <div class="talent-showcase-heading">
+              <div>
+                <p class="eyebrow"><span class="eyebrow-line"></span> Next up, your name</p>
+                <h2 id="talent-showcase-heading">U21 <span>TALENT.</span></h2>
+                <p class="talent-showcase-copy">A place for the next generation to show their game. Open to men's and women's U21 players.</p>
+              </div>
+              <a class="button button-light talent-browse-link" href="talent.html">See talent <span aria-hidden="true">→</span></a>
+            </div>
+
+            <p class="talent-demo-note">Sample layout · Placeholder photos and profiles · No player videos have been published yet</p>
+
+            <div class="talent-preview-grid">
+              <article class="talent-preview-card">
+                <div class="talent-preview-photo talent-photo-one" role="img" aria-label="Placeholder football player photo">
+                  <span class="talent-photo-label">PHOTO PREVIEW</span>
+                  <span class="talent-photo-index">01</span>
+                </div>
+                <div class="talent-preview-info"><span>MEN'S U21 · SAMPLE PROFILE</span><strong>Sample Player 01</strong><small>Winger · 18–20</small></div>
+              </article>
+              <article class="talent-preview-card">
+                <div class="talent-preview-photo talent-photo-two" role="img" aria-label="Placeholder football player photo">
+                  <span class="talent-photo-label">PHOTO PREVIEW</span>
+                  <span class="talent-photo-index">02</span>
+                </div>
+                <div class="talent-preview-info"><span>WOMEN'S U21 · SAMPLE PROFILE</span><strong>Sample Player 02</strong><small>Midfielder · Under 18</small></div>
+              </article>
+              <article class="talent-preview-card">
+                <div class="talent-preview-photo talent-photo-three" role="img" aria-label="Placeholder football player photo">
+                  <span class="talent-photo-label">PHOTO PREVIEW</span>
+                  <span class="talent-photo-index">03</span>
+                </div>
+                <div class="talent-preview-info"><span>MEN'S U21 · SAMPLE PROFILE</span><strong>Sample Player 03</strong><small>Defender · Under 18</small></div>
+              </article>
+              <article class="talent-preview-card">
+                <div class="talent-preview-photo talent-photo-four" role="img" aria-label="Placeholder football player photo">
+                  <span class="talent-photo-label">PHOTO PREVIEW</span>
+                  <span class="talent-photo-index">04</span>
+                </div>
+                <div class="talent-preview-info"><span>WOMEN'S U21 · SAMPLE PROFILE</span><strong>Sample Player 04</strong><small>Forward · 18–20</small></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="skills-submission" aria-labelledby="skills-heading">
+            <div class="skills-intro">
+              <p class="eyebrow"><span class="eyebrow-line"></span> Your moment starts here</p>
+              <h3 id="skills-heading">SHOW US<br />WHAT YOU'VE <span>GOT.</span></h3>
+              <p>Under 21? Show us your skills. We welcome players from the men's and women's teams.</p>
+              <div class="submission-note">
+                <span class="submission-note-icon" aria-hidden="true">i</span>
+                <p><strong>Private preview only.</strong> This demo doesn't upload or publish videos. Real submissions need a secure club review system.</p>
+              </div>
+            </div>
+
+            <div class="skills-form-wrap">
+              <form class="skills-form" id="skills-form">
+                <div class="form-field">
+                  <label for="skill-name">Display name</label>
+                  <input id="skill-name" name="displayName" type="text" maxlength="40" autocomplete="nickname" placeholder="How should we credit you?" required />
+                  <small>Use a nickname if you prefer. Please don't include contact details.</small>
+                </div>
+
+                <div class="form-field-pair">
+                  <div class="form-field">
+                    <label for="skill-team">Team</label>
+                    <select id="skill-team" name="team" required>
+                      <option value="" selected disabled>Choose your team</option>
+                      <option value="Men's U21">Men's U21</option>
+                      <option value="Women's U21">Women's U21</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="skill-age-group">Age group</label>
+                    <select id="skill-age-group" name="ageGroup" required>
+                      <option value="" selected disabled>Choose age group</option>
+                      <option value="under-18">Under 18</option>
+                      <option value="18-20">18–20</option>
+                    </select>
+                  </div>
+                </div>
+
+                <label class="file-picker" for="skill-video">
+                  <span class="file-picker-icon" aria-hidden="true">＋</span>
+                  <span class="file-picker-copy">
+                    <strong>Choose your skills video</strong>
+                    <small class="file-name">MP4, WebM or MOV · Up to 100 MB</small>
+                  </span>
+                  <input id="skill-video" name="video" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" required />
+                </label>
+
+                <label class="consent-check">
+                  <input id="under-21-confirm" name="under21" type="checkbox" required />
+                  <span>I confirm I am under 21 and have permission to submit this video.</span>
+                </label>
+
+                <label class="consent-check guardian-consent" hidden>
+                  <input id="guardian-consent" name="guardianConsent" type="checkbox" />
+                  <span>My parent or guardian knows about and agrees to this submission.</span>
+                </label>
+
+                <label class="consent-check">
+                  <input id="video-consent" name="videoConsent" type="checkbox" required />
+                  <span>I have permission from everyone shown in the video to share it for club review.</span>
+                </label>
+
+                <button class="button skills-submit" type="submit">Preview submission <span aria-hidden="true">→</span></button>
+                <p class="skills-form-message" aria-live="polite"></p>
+              </form>
+
+              <div class="submission-previews" aria-live="polite">
+                <h4>Your local previews</h4>
+                <p class="empty-previews">Any previews you add here stay in this browser session and are not sent to the club.</p>
+                <div class="submission-list"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="squad-section section-shell" id="squad" aria-labelledby="squad-heading">
+        <div class="squad-intro">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> The people behind the badge</p>
+          <h2 id="squad-heading">BUILT<br />TOGETHER.</h2>
+          <p>More than names on a team sheet. This is the start of something we build side by side.</p>
+          <a class="button button-dark" href="#newsletter">Meet your team <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="squad-photo">
+          <div class="squad-photo-image" role="img" aria-label="Football team huddled together before kickoff"></div>
+          <span class="photo-stamp">ONE<br />TEAM<br /><b>ONE</b><br />DREAM</span>
+          <span class="photo-caption">THE FUTURE IS OURS TO MAKE.</span>
+        </div>
+      </section>
+
+      <section class="club-banner" id="club" aria-labelledby="club-heading">
+        <div class="club-banner-image" role="img" aria-label="Supporters gathered together in a football stadium"></div>
+        <div class="club-banner-overlay"></div>
+        <div class="club-banner-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> This is your invitation</p>
+          <h2 id="club-heading">THE FUTURE<br />IS <span>OURS.</span></h2>
+          <p>Come for the football. Stay for everything we can be together.</p>
+          <a class="button button-light" href="#newsletter">Find your place <span aria-hidden="true">→</span></a>
+        </div>
+        <span class="banner-side-note">NEWTEAM FC · EST. NEXT</span>
+      </section>
+
+      <section class="newsletter section-shell" id="newsletter" aria-labelledby="newsletter-heading">
+        <div class="newsletter-copy">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Stay in the loop</p>
+          <h2 id="newsletter-heading">FIRST TO<br />KNOW. <span>FIRST TO GO.</span></h2>
+        </div>
+        <form class="newsletter-form">
+          <label for="email">News, matchday moments, and the good stuff. Straight to your inbox.</label>
+          <div class="email-row">
+            <input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email" required />
+            <button type="submit" aria-label="Subscribe to the newsletter">Sign me up <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-message" aria-live="polite"></p>
+          <p class="form-legal">By signing up, you agree to receive updates from Newteam FC. Unsubscribe any time.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home" aria-label="Newteam FC home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark__star">✦</span>
+          <span class="brand-mark__letters">NT</span>
+        </span>
+        <span class="brand-name">NEWTEAM <span>FC</span></span>
+      </a>
+      <p>MADE FOR THE MOMENTS. BUILT FOR EVERYONE.</p>
+      <a class="back-to-top" href="#home">Back to top ↑</a>
+      <small>© <span id="year"></span> Newteam FC. The story is just beginning.</small>
+    </footer>
+  </body>
+</html>
